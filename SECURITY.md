@@ -33,4 +33,4 @@ APKs are signed with a single key. Its certificate SHA-256 is:
 
 `d09543509523f019649e34f28e1bb557455cead0be54e8d51be576d20e3d72b4`
 
-The app shows the certificate of the installed APK in About, "Signing certificate", read from Android at run time. If it differs from the one above, the app was not built by us. Obtainium and Android refuse an update signed with any other key.
+The app shows the certificate of the installed APK in About, "Signing certificate" (first 8 and last 4 characters: `d0954350…72b4`), read from Android at run time. If it differs from the one above, the app was not built by us. Obtainium and Android refuse an update signed with any other key.
